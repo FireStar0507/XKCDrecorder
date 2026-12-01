@@ -7,36 +7,36 @@
 
 
 ## 最新漫画
-### Tiny Squirrels
-No.3330
-![图片不见了~~~](https://imgs.xkcd.com/comics/tiny_squirrels.png)
+### Home Advice
+No.3331
+![图片不见了~~~](https://imgs.xkcd.com/comics/home_advice.png)
 
-[原址](https://xkcd.com//3330) [下载](https://imgs.xkcd.com/comics/tiny_squirrels.png)
+[原址](https://xkcd.com//3331) [下载](https://imgs.xkcd.com/comics/home_advice.png)
 
 
 
 ## 随机漫画
-### How it Works
-No.385
-![图片不见了~~~](https://imgs.xkcd.com/comics/how_it_works.png)
+### Disclaimer
+No.3126
+![图片不见了~~~](https://imgs.xkcd.com/comics/disclaimer.png)
 
-[原址](https://xkcd.com//385) [下载](https://imgs.xkcd.com/comics/how_it_works.png)
-
-
-
-### Sword in the Stone
-No.1521
-![图片不见了~~~](https://imgs.xkcd.com/comics/sword_in_the_stone.png)
-
-[原址](https://xkcd.com//1521) [下载](https://imgs.xkcd.com/comics/sword_in_the_stone.png)
+[原址](https://xkcd.com//3126) [下载](https://imgs.xkcd.com/comics/disclaimer.png)
 
 
 
-### Subduction License
-No.1388
-![图片不见了~~~](https://imgs.xkcd.com/comics/subduction_license.png)
+### Pressures
+No.1067
+![图片不见了~~~](https://imgs.xkcd.com/comics/pressures.png)
 
-[原址](https://xkcd.com//1388) [下载](https://imgs.xkcd.com/comics/subduction_license.png)
+[原址](https://xkcd.com//1067) [下载](https://imgs.xkcd.com/comics/pressures.png)
+
+
+
+### Glass Trolling
+No.1304
+![图片不见了~~~](https://imgs.xkcd.com/comics/glass_trolling.png)
+
+[原址](https://xkcd.com//1304) [下载](https://imgs.xkcd.com/comics/glass_trolling.png)
 
 
 
