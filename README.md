@@ -7,36 +7,36 @@
 
 
 ## 最新漫画
-### Home Advice
-No.3331
-![图片不见了~~~](https://imgs.xkcd.com/comics/home_advice.png)
+### Dark Water
+No.3332
+![图片不见了~~~](https://imgs.xkcd.com/comics/dark_water.png)
 
-[原址](https://xkcd.com//3331) [下载](https://imgs.xkcd.com/comics/home_advice.png)
+[原址](https://xkcd.com//3332) [下载](https://imgs.xkcd.com/comics/dark_water.png)
 
 
 
 ## 随机漫画
-### Disclaimer
-No.3126
-![图片不见了~~~](https://imgs.xkcd.com/comics/disclaimer.png)
+### Conversation
+No.1423
+![图片不见了~~~](https://imgs.xkcd.com/comics/conversation.png)
 
-[原址](https://xkcd.com//3126) [下载](https://imgs.xkcd.com/comics/disclaimer.png)
-
-
-
-### Pressures
-No.1067
-![图片不见了~~~](https://imgs.xkcd.com/comics/pressures.png)
-
-[原址](https://xkcd.com//1067) [下载](https://imgs.xkcd.com/comics/pressures.png)
+[原址](https://xkcd.com//1423) [下载](https://imgs.xkcd.com/comics/conversation.png)
 
 
 
-### Glass Trolling
-No.1304
-![图片不见了~~~](https://imgs.xkcd.com/comics/glass_trolling.png)
+### Dubious Study
+No.1847
+![图片不见了~~~](https://imgs.xkcd.com/comics/dubious_study.png)
 
-[原址](https://xkcd.com//1304) [下载](https://imgs.xkcd.com/comics/glass_trolling.png)
+[原址](https://xkcd.com//1847) [下载](https://imgs.xkcd.com/comics/dubious_study.png)
+
+
+
+### What to Bring
+No.1890
+![图片不见了~~~](https://imgs.xkcd.com/comics/what_to_bring.png)
+
+[原址](https://xkcd.com//1890) [下载](https://imgs.xkcd.com/comics/what_to_bring.png)
 
 
 
