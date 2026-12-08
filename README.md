@@ -7,36 +7,36 @@
 
 
 ## 最新漫画
-### Canal Construction
-No.3333
-![图片不见了~~~](https://imgs.xkcd.com/comics/canal_construction.png)
+### Metacleaner
+No.3334
+![图片不见了~~~](https://imgs.xkcd.com/comics/metacleaner.png)
 
-[原址](https://xkcd.com//3333) [下载](https://imgs.xkcd.com/comics/canal_construction.png)
+[原址](https://xkcd.com//3334) [下载](https://imgs.xkcd.com/comics/metacleaner.png)
 
 
 
 ## 随机漫画
-### Vet
-No.1558
-![图片不见了~~~](https://imgs.xkcd.com/comics/vet.png)
+### Want
+No.49
+![图片不见了~~~](https://imgs.xkcd.com/comics/want.jpg)
 
-[原址](https://xkcd.com//1558) [下载](https://imgs.xkcd.com/comics/vet.png)
-
-
-
-### Valentine's Day
-No.223
-![图片不见了~~~](https://imgs.xkcd.com/comics/valentines_day.jpg)
-
-[原址](https://xkcd.com//223) [下载](https://imgs.xkcd.com/comics/valentines_day.jpg)
+[原址](https://xkcd.com//49) [下载](https://imgs.xkcd.com/comics/want.jpg)
 
 
 
-### Not Available
-No.1969
-![图片不见了~~~](https://imgs.xkcd.com/comics/not_available.png)
+### AI Methodology
+No.2451
+![图片不见了~~~](https://imgs.xkcd.com/comics/ai_methodology.png)
 
-[原址](https://xkcd.com//1969) [下载](https://imgs.xkcd.com/comics/not_available.png)
+[原址](https://xkcd.com//2451) [下载](https://imgs.xkcd.com/comics/ai_methodology.png)
+
+
+
+### 50 ccs
+No.1713
+![图片不见了~~~](https://imgs.xkcd.com/comics/50_ccs.png)
+
+[原址](https://xkcd.com//1713) [下载](https://imgs.xkcd.com/comics/50_ccs.png)
 
 
 
