@@ -7,36 +7,36 @@
 
 
 ## 最新漫画
-### Metacleaner
-No.3334
-![图片不见了~~~](https://imgs.xkcd.com/comics/metacleaner.png)
+### Restrictions
+No.3335
+![图片不见了~~~](https://imgs.xkcd.com/comics/restrictions.png)
 
-[原址](https://xkcd.com//3334) [下载](https://imgs.xkcd.com/comics/metacleaner.png)
+[原址](https://xkcd.com//3335) [下载](https://imgs.xkcd.com/comics/restrictions.png)
 
 
 
 ## 随机漫画
-### Want
-No.49
-![图片不见了~~~](https://imgs.xkcd.com/comics/want.jpg)
+### Bun Alert
+No.1871
+![图片不见了~~~](https://imgs.xkcd.com/comics/bun_alert.png)
 
-[原址](https://xkcd.com//49) [下载](https://imgs.xkcd.com/comics/want.jpg)
-
-
-
-### AI Methodology
-No.2451
-![图片不见了~~~](https://imgs.xkcd.com/comics/ai_methodology.png)
-
-[原址](https://xkcd.com//2451) [下载](https://imgs.xkcd.com/comics/ai_methodology.png)
+[原址](https://xkcd.com//1871) [下载](https://imgs.xkcd.com/comics/bun_alert.png)
 
 
 
-### 50 ccs
-No.1713
-![图片不见了~~~](https://imgs.xkcd.com/comics/50_ccs.png)
+### Copyright
+No.14
+![图片不见了~~~](https://imgs.xkcd.com/comics/copyright.jpg)
 
-[原址](https://xkcd.com//1713) [下载](https://imgs.xkcd.com/comics/50_ccs.png)
+[原址](https://xkcd.com//14) [下载](https://imgs.xkcd.com/comics/copyright.jpg)
+
+
+
+### Snacktime Rules
+No.183
+![图片不见了~~~](https://imgs.xkcd.com/comics/snacktime_rules.png)
+
+[原址](https://xkcd.com//183) [下载](https://imgs.xkcd.com/comics/snacktime_rules.png)
 
 
 
