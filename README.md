@@ -7,36 +7,36 @@
 
 
 ## 最新漫画
-### Landing Rockets
-No.3340
-![图片不见了~~~](https://imgs.xkcd.com/comics/landing_rockets.png)
+### Observatory
+No.3341
+![图片不见了~~~](https://imgs.xkcd.com/comics/observatory.png)
 
-[原址](https://xkcd.com//3340) [下载](https://imgs.xkcd.com/comics/landing_rockets.png)
+[原址](https://xkcd.com//3341) [下载](https://imgs.xkcd.com/comics/observatory.png)
 
 
 
 ## 随机漫画
-### Königsberg
-No.2694
-![图片不见了~~~](https://imgs.xkcd.com/comics/konigsberg.png)
+### It Might Be Cool
+No.535
+![图片不见了~~~](https://imgs.xkcd.com/comics/it_might_be_cool.png)
 
-[原址](https://xkcd.com//2694) [下载](https://imgs.xkcd.com/comics/konigsberg.png)
-
-
-
-### Estimation
-No.612
-![图片不见了~~~](https://imgs.xkcd.com/comics/estimation.png)
-
-[原址](https://xkcd.com//612) [下载](https://imgs.xkcd.com/comics/estimation.png)
+[原址](https://xkcd.com//535) [下载](https://imgs.xkcd.com/comics/it_might_be_cool.png)
 
 
 
-### Extinction Mechanisms
-No.2845
-![图片不见了~~~](https://imgs.xkcd.com/comics/extinction_mechanisms.png)
+### Swimsuit Issue
+No.751
+![图片不见了~~~](https://imgs.xkcd.com/comics/swimsuit_issue.png)
 
-[原址](https://xkcd.com//2845) [下载](https://imgs.xkcd.com/comics/extinction_mechanisms.png)
+[原址](https://xkcd.com//751) [下载](https://imgs.xkcd.com/comics/swimsuit_issue.png)
+
+
+
+### Elements
+No.965
+![图片不见了~~~](https://imgs.xkcd.com/comics/elements.png)
+
+[原址](https://xkcd.com//965) [下载](https://imgs.xkcd.com/comics/elements.png)
 
 
 
