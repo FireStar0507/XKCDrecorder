@@ -7,36 +7,36 @@
 
 
 ## 最新漫画
-### Observatory
-No.3341
-![图片不见了~~~](https://imgs.xkcd.com/comics/observatory.png)
+### Triple Slit Experiment
+No.3342
+![图片不见了~~~](https://imgs.xkcd.com/comics/triple_slit_experiment.png)
 
-[原址](https://xkcd.com//3341) [下载](https://imgs.xkcd.com/comics/observatory.png)
+[原址](https://xkcd.com//3342) [下载](https://imgs.xkcd.com/comics/triple_slit_experiment.png)
 
 
 
 ## 随机漫画
-### It Might Be Cool
-No.535
-![图片不见了~~~](https://imgs.xkcd.com/comics/it_might_be_cool.png)
+### Clich&eacute;d Exchanges
+No.259
+![图片不见了~~~](https://imgs.xkcd.com/comics/cliched_exchanges.png)
 
-[原址](https://xkcd.com//535) [下载](https://imgs.xkcd.com/comics/it_might_be_cool.png)
-
-
-
-### Swimsuit Issue
-No.751
-![图片不见了~~~](https://imgs.xkcd.com/comics/swimsuit_issue.png)
-
-[原址](https://xkcd.com//751) [下载](https://imgs.xkcd.com/comics/swimsuit_issue.png)
+[原址](https://xkcd.com//259) [下载](https://imgs.xkcd.com/comics/cliched_exchanges.png)
 
 
 
-### Elements
-No.965
-![图片不见了~~~](https://imgs.xkcd.com/comics/elements.png)
+### Profile Info
+No.1303
+![图片不见了~~~](https://imgs.xkcd.com/comics/profile_info.png)
 
-[原址](https://xkcd.com//965) [下载](https://imgs.xkcd.com/comics/elements.png)
+[原址](https://xkcd.com//1303) [下载](https://imgs.xkcd.com/comics/profile_info.png)
+
+
+
+### Externalities
+No.1193
+![图片不见了~~~](https://imgs.xkcd.com/comics/externalities.png)
+
+[原址](https://xkcd.com//1193) [下载](https://imgs.xkcd.com/comics/externalities.png)
 
 
 
