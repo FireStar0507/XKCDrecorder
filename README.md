@@ -7,36 +7,36 @@
 
 
 ## 最新漫画
-### Full Control
-No.3344
-![图片不见了~~~](https://imgs.xkcd.com/comics/full_control.png)
+### Cover
+No.3345
+![图片不见了~~~](https://imgs.xkcd.com/comics/cover.png)
 
-[原址](https://xkcd.com//3344) [下载](https://imgs.xkcd.com/comics/full_control.png)
+[原址](https://xkcd.com//3345) [下载](https://imgs.xkcd.com/comics/cover.png)
 
 
 
 ## 随机漫画
-### Chemical Formula
-No.3200
-![图片不见了~~~](https://imgs.xkcd.com/comics/chemical_formula.png)
+### Indirect Detection
+No.2071
+![图片不见了~~~](https://imgs.xkcd.com/comics/indirect_detection.png)
 
-[原址](https://xkcd.com//3200) [下载](https://imgs.xkcd.com/comics/chemical_formula.png)
-
-
-
-### About 20 Pounds
-No.3085
-![图片不见了~~~](https://imgs.xkcd.com/comics/about_20_pounds.png)
-
-[原址](https://xkcd.com//3085) [下载](https://imgs.xkcd.com/comics/about_20_pounds.png)
+[原址](https://xkcd.com//2071) [下载](https://imgs.xkcd.com/comics/indirect_detection.png)
 
 
 
-### The Last Molecule
-No.2552
-![图片不见了~~~](https://imgs.xkcd.com/comics/the_last_molecule.png)
+### Reverse Euphemisms
+No.168
+![图片不见了~~~](https://imgs.xkcd.com/comics/reverse_euphemisms.png)
 
-[原址](https://xkcd.com//2552) [下载](https://imgs.xkcd.com/comics/the_last_molecule.png)
+[原址](https://xkcd.com//168) [下载](https://imgs.xkcd.com/comics/reverse_euphemisms.png)
+
+
+
+### Noise Filter
+No.2777
+![图片不见了~~~](https://imgs.xkcd.com/comics/noise_filter.png)
+
+[原址](https://xkcd.com//2777) [下载](https://imgs.xkcd.com/comics/noise_filter.png)
 
 
 
